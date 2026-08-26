@@ -5,7 +5,7 @@
 #include <future>
 #include <latch>
 
-using namespace lsplant;
+using namespace commplant;
 using namespace std::chrono_literals;
 
 namespace {

@@ -25,7 +25,7 @@ jobs:
           version: 1.12.0
       - name: Build with Gradle
         run: |
-          ./gradlew :lsplant:publish
+          ./gradlew :commplant:publish
         env:
           ORG_GRADLE_PROJECT_signingKey: ${{ secrets.maven_pgp_signingKey }}
           ORG_GRADLE_PROJECT_signingPassword: ${{ secrets.maven_pgp_signingPassword }}
